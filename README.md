@@ -1,11 +1,9 @@
 # Sınır Kontrol Oyunu
 
-*Papers, Please* esintili, C# Windows Forms (.NET Framework 4.8) ve SQLite kullanılarak geliştirilmiş bir gümrük kontrol simülasyonu.
+C# Windows Forms (.NET Framework 4.8) ve SQLite kullanılarak geliştirilmiş bir gümrük kontrol simülasyonu.
 
 ## Özellikler
 
-- **1980'ler Gümrük Kontrol Gişesi Teması:** Beton, zeytin yeşili, pirinç detaylar, bordo kapaklı pasaport kâğıdı, adaçayı yeşili vize/sağlık fişi ve eğik kauçuk mühür (`DamgaRozeti`).
-- **Gerçekçi Yolcu Portreleri:** Projeye gömülü 16 adet gerçekçi insan fotoğrafı (cinsiyet eşleşmeli ve tekrarsız deste algoritmalı) + 56 ad × 32 soyad ile zengin kimlik kombinasyonları.
 - **Günlük Kararname (Dinamik Kurallar):** Her vardiyada rastgele belirlenen geçici kurallar:
   - Belirli bir ülke vatandaşlarından sağlık belgesi zorunluluğu
   - Belirli bir ülke pasaportlarında maksimum 5 yıl geçerlilik sınırı
